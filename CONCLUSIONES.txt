@@ -1,0 +1,30 @@
+EJERCICIO 2 – Conclusiones
+
+✔ Cobertura del ejercicio:
+Se logró automatizar completamente el flujo de gestión de usuarios a través de las APIs REST de PetStore:
+1. Creación de usuario
+2. Consulta de datos del usuario
+3. Actualización de nombre y email
+4. Verificación de la actualización
+5. Eliminación del usuario
+
+✔ Hallazgos:
+- La API de PetStore responde correctamente para cada operación CRUD básica de usuario.
+- Todos los endpoints funcionaron como se esperaba con datos válidos.
+- Karate facilitó la lectura y escritura de pruebas en un formato muy cercano a lenguaje natural.
+- La generación de reportes fue automática y útil para el seguimiento.
+
+✔ Buenas prácticas aplicadas:
+- Uso de variables (`def`) para reutilización de datos
+- Uso de archivos `.feature` separados por responsabilidad
+- Validación de status code y contenido esperado en las respuestas
+- Reporte de resultados accesible para revisión
+
+✔ Oportunidades de mejora:
+- Agregar pruebas con datos inválidos para validar manejo de errores
+- Separar los datos de prueba en un archivo externo (`.json` o `.csv`)
+- Integración con CI/CD (GitHub Actions o Jenkins) para ejecución continua
+
+✔ Conclusión general:
+Karate se mostró como una herramienta potente y simple para pruebas RESTful. El ejercicio cubrió satisfactoriamente todo el flujo de pruebas requerido, permitiendo validar tanto la lógica del API como los datos intercambiados.
+
